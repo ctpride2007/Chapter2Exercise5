@@ -1,20 +1,25 @@
-// Chapter2Exercise5.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
+/*
+*File Name: Chapter2Exercise5
+*Programmer: Carter Pride
+*Date: 09/25
+*/
+//Function: To get the average of a series of values, you add the values up then divide the sum by the number of values. Write a program that stores the following values in five different variables: 28, 32, 37, 24, and 33. The program should first calculate the sum of these five variables and store the result in a separate variable named sum. Then, the program should divide the sum variable by 5 to get the average. Display the average on the screen.
+
 
 #include <iostream>
+using namespace std;
 
-int main()
+void main()
 {
-    std::cout << "Hello World!\n";
+	int number1 = 28;
+	int number2 = 32;
+	int number3 = 37;
+	int number4 = 24;
+	int number5 = 33;
+
+	int sum = number1 + number2 + number3 + number4 + number5;
+
+	int average = sum / 5;
+
+	cout << "The average is..." << average << endl;
 }
-
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
-
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
